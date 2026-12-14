@@ -1,0 +1,30 @@
+symbol,exchange,sector
+ACB,HOSE,Banks
+BID,HOSE,Banks
+CTG,HOSE,Banks
+HDB,HOSE,Banks
+MBB,HOSE,Banks
+STB,HOSE,Banks
+TCB,HOSE,Banks
+TPB,HOSE,Banks
+VCB,HOSE,Banks
+VPB,HOSE,Banks
+SSI,HOSE,Securities
+BVH,HOSE,Insurance
+FPT,HOSE,Technology
+MWG,HOSE,Retail
+PNJ,HOSE,Retail
+MSN,HOSE,Consumer
+VNM,HOSE,Consumer
+SAB,HOSE,Consumer
+HPG,HOSE,Materials
+DGC,HOSE,Materials
+GVR,HOSE,Materials
+GAS,HOSE,Energy
+PLX,HOSE,Energy
+POW,HOSE,Utilities
+REE,HOSE,Utilities
+VHM,HOSE,Real estate
+VIC,HOSE,Real estate
+VRE,HOSE,Real estate
+VJC,HOSE,Transport
